@@ -70,8 +70,8 @@ Givert|모바일게임 기획,개발 / 스타트업|2014 ~ 2017
 
 2. 개발
 
-*  Front-end: `javascript` `reactjs` `vue` `html` `css`
-*  Back-end: `Node.js`  `aws` `Mysql`
+*  Front-end: `javascript` `react` `vue` `html` `css`
+*  Back-end: `Node.js`  `aws` `Mysql``firebase`
 
 
 
