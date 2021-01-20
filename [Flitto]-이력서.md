@@ -1,0 +1,77 @@
+## 이력서
+
+
+
+<br>
+
+
+> #### 기본정보
+
+
+
+#### 길영수
+
+* `이메일`  youngsu.gil@gmail.com 
+
+* `연락처`  +82 10-2983-1229
+
+
+
+#### 지원동기
+
+```
+전세계 1억명이 사용하는 통합 번역 플랫폼이 될 수 있도록 힘을 보태고자 지원하게 되었습니다.
+```
+
+<br>
+
+
+
+> #### 경력
+
+기업명|역할|재직기관
+--|--|--
+기부미썸싱|웹 기획,디자인 / 스타트업|2020~
+바른손|웹디자인 / 실장|2018 ~ 2020
+Givert|모바일게임 기획,개발 / 스타트업|2014 ~ 2017
+서울대학교Qolt|연구원|2011 ~ 2013
+리빙아이콘|제품 기획및디자인 / 실장|2011 ~ 2013
+한남대학교|제품디자인 / 강사|2010 ~ 2011
+삼성잔자|제품디자인 / 사원|2008 ~ 2011
+
+<br>
+
+> #### 학력
+
+* 서울대학교 디자인학부 제품디자인 졸업
+
+
+<br>
+
+> #### 프로젝트
+
+1. [기부미썸싱](https://givumesomething.com/) : 웹플랫폼
+2. [팬덤컵](https://www.youtube.com/watch?v=1u1UWZHUKiQ) : 모바일게임
+3. [대통령달리기](http://drive.google.com/uc?export=view&id=1EsJYdMZnaEqVCKqUOQaXvujQJfnH5y3Q
+) : 모바일게임
+4. [리빙아이콘 푸드팔레트](http://drive.google.com/uc?export=view&id=1NH6oxcB_yQU9RMB0BnDeS8mzeCs1xbr0) : 주방제품
+
+
+<br>
+
+> #### 활동분야
+
+1. 디자인
+
+
+* 2D: `photoshop` `illustrator` `indesign` 
+* 3D: `Alias` 
+* 영상: `final cut pro`
+
+2. 개발
+
+* Front-end: `javascript` `reactjs` `vue` `html` `css`
+* Back-end: `Node.js`  `aws` `Mysql`
+
+
+
