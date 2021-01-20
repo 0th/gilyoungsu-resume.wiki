@@ -64,14 +64,14 @@ Givert|모바일게임 기획,개발 / 스타트업|2014 ~ 2017
 1. 디자인
 
 
-- [x] 2D: `photoshop` `illustrator` `indesign` 
-- [x] 3D: `Alias` 
-- [x] 영상: `final cut pro`
+*  2D: `photoshop` `illustrator` `indesign` 
+*  3D: `Alias` 
+*  영상: `final cut pro`
 
 2. 개발
 
-- [x] Front-end: `javascript` `reactjs` `vue` `html` `css`
-- [x] Back-end: `Node.js`  `aws` `Mysql`
+*  Front-end: `javascript` `reactjs` `vue` `html` `css`
+*  Back-end: `Node.js`  `aws` `Mysql`
 
 
 
