@@ -51,11 +51,12 @@ Givert|모바일게임 기획,개발 / 스타트업|2014 ~ 2017
 > #### 프로젝트
 
 1. [기부미썸싱](https://givumesomething.com/) : 웹플랫폼
-2. 오픈주식 및 비트코인 자동거래: 웹플랫폼
-3. [팬덤컵](https://www.youtube.com/watch?v=1u1UWZHUKiQ) : 모바일게임
-4. [대통령달리기](http://drive.google.com/uc?export=view&id=1EsJYdMZnaEqVCKqUOQaXvujQJfnH5y3Q
+2. 비트코인 자동거래
+3. 오픈주식 : 웹플랫폼
+4. [팬덤컵](https://www.youtube.com/watch?v=1u1UWZHUKiQ) : 모바일게임
+5. [대통령달리기](http://drive.google.com/uc?export=view&id=1EsJYdMZnaEqVCKqUOQaXvujQJfnH5y3Q
 ) : 모바일게임
-5. [리빙아이콘 푸드팔레트](http://drive.google.com/uc?export=view&id=1NH6oxcB_yQU9RMB0BnDeS8mzeCs1xbr0) : 주방제품
+6. [리빙아이콘 푸드팔레트](http://drive.google.com/uc?export=view&id=1NH6oxcB_yQU9RMB0BnDeS8mzeCs1xbr0) : 주방제품
 
 
 <br>
