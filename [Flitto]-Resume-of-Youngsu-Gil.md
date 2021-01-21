@@ -50,12 +50,12 @@ Givert|모바일게임 기획,개발 / 스타트업|2014 ~ 2017
 
 > #### 프로젝트
 
-1. [기부미썸싱](https://givumesomething.com/) : 웹플랫폼
-2. [JOLSE](https://jolse.com/) : 웹
+1. [기부미썸싱](https://givumesomething.com/) : 웹 플랫폼
+2. [JOLSE](https://jolse.com/) : 웹,모바일 플랫폼 
 3. 비트코인 자동거래 : 어플리케이션
-4. 오픈주식 : 웹플랫폼
-5. [팬덤컵](https://www.youtube.com/watch?v=1u1UWZHUKiQ) : 모바일게임
-6. [대통령달리기](https://drive.google.com/file/d/1EsJYdMZnaEqVCKqUOQaXvujQJfnH5y3Q/view?usp=sharing ) : 모바일게임
+4. 오픈주식 : 웹 플랫폼
+5. [팬덤컵](https://www.youtube.com/watch?v=1u1UWZHUKiQ) : 모바일 게임
+6. [대통령달리기](https://drive.google.com/file/d/1EsJYdMZnaEqVCKqUOQaXvujQJfnH5y3Q/view?usp=sharing ) : 모바일 게임
 7. [리빙아이콘 푸드팔레트](https://drive.google.com/file/d/1NH6oxcB_yQU9RMB0BnDeS8mzeCs1xbr0/view?usp=sharing) : 주방제품
 
 
